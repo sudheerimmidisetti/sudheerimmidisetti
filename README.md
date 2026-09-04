@@ -11,10 +11,10 @@
 - 💼 Full Stack Developer who enjoys turning ideas into real-world web applications using ReactJS, Node.js, Express.js, and MongoDB.
 - 💻 Certified in C, C++, Java, Python, SQL, HTML, CSS, JS, and ReactJS Basics.
 - 🏅 Certified by **Microsoft** in **GitHub Foundations** with knowledge of Git, repositories, and collaboration.
-- 🏆 Achieved a **LeetCode rating of 1786 (Top 8.88%)** with **800+ problems solved**.
+- 🏆 Achieved a **LeetCode rating of 1830 (Top 7.13%)** with **810+ problems solved**.
 - 🥇 **4⭐ badges** in C, SQL, Java, and Python; **3⭐ badges** in C++ and Problem Solving on HackerRank.
 - 🌐 Solved **350+ problems in GeeksforGeeks**.
-- 🏆 Achieved a **peak rating of 2001** in the new CodeChef contest **Monday Munch – DSA Challenge**.
+- 🏆 Achieved a **peak rating of 2017** in the new CodeChef contest **Monday Munch – DSA Challenge**.
 - 💪 Solved **1000+ problems on CodeChef** through **Competitive Programming Contests**, with a **peak rating of 1619**.
 - 🧩 **Codeforces Newbie** with a **peak rating of 1188** and **290+ problems solved**.
 - 🚗 Built a **Car Wash Queue Management System** using C (Queue Data Structure).
