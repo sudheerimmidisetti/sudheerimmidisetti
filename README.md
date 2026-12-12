@@ -11,7 +11,7 @@
 - 💼 Full Stack Developer who enjoys turning ideas into real-world web applications using ReactJS, Node.js, Express.js, and MongoDB.
 - 💻 Certified in C, C++, Java, Python, SQL, HTML, CSS, JS, and ReactJS Basics.
 - 🏅 Certified by **Microsoft** in **GitHub Foundations** with knowledge of Git, repositories, and collaboration.
-- 🏆 Achieved a **LeetCode rating of 1895 (Top 4.82%)** with **830+ problems solved**.
+- 🏆 Achieved a **LeetCode rating of 1895 (Top 4.82%)** with **860+ problems solved**.
 - 🥇 **4⭐ badges** in C, SQL, Java, and Python; **3⭐ badges** in C++ and Problem Solving on HackerRank.
 - 🌐 Solved **350+ problems in GeeksforGeeks**.
 - 🏆 Achieved a **peak rating of 2017** in the new CodeChef contest **Monday Munch – DSA Challenge**.
